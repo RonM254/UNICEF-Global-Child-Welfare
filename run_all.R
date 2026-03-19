@@ -1,6 +1,0 @@
-# One-line execution (runs the entire pipeline)
-source("R/00_setup.R")
-source("R/01_data_pull.R")
-source("R/02_data_cleaning.R")
-source("R/03_eda.R")
-source("R/04_modelling.R")

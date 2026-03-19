@@ -29,7 +29,7 @@ cat("📂 Loading raw data...\n")
 raw <- read_csv("data/raw/raw_all_indicators.csv", show_col_types = FALSE)
 manifest <- read_csv("data/raw/indicator_manifest.csv", show_col_types = FALSE)
 
-cat(glue("  Loaded: {nrow(raw):,} rows × {ncol(raw)} columns\n\n"))
+cat(glue("  Loaded: {format(nrow(raw), big.mark = ',')} rows × {ncol(raw)} columns\n\n"))
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -45,7 +45,13 @@ cat("🔧 Standardising column names and types...\n")
 df <- raw %>%
   clean_names() %>%
   rename_with(~ str_replace_all(., "__", "_")) %>%
-  
+  rename(
+    ref_area = iso3,
+    time_period = period,
+    obs_value = value,
+    residence_type = residence
+  ) %>%
+
   # Cast core fields
   mutate(
     time_period  = as.integer(time_period),
@@ -54,8 +60,13 @@ df <- raw %>%
     
     # Normalise categorical disaggregation fields
     sex              = str_to_lower(str_trim(sex %||% "total")),
+    sex              = ifelse(sex %in% c("_t", "_T"), "total", sex),
+    sex              = ifelse(sex == "f", "female", sex),
+    sex              = ifelse(sex == "m", "male", sex),
     residence_type   = str_to_lower(str_trim(residence_type %||% "total")),
+    residence_type   = ifelse(residence_type %in% c("_t", "_T"), "total", residence_type),
     wealth_quintile  = str_to_lower(str_trim(wealth_quintile %||% "total")),
+    wealth_quintile  = ifelse(wealth_quintile %in% c("_t", "_T"), "total", wealth_quintile),
     
     # Fix obs_status: "_E" = estimate, "_M" = missing, etc.
     obs_status = replace_na(obs_status, "unknown")
@@ -70,7 +81,7 @@ df <- raw %>%
     time_period <= as.integer(format(Sys.Date(), "%Y"))
   )
 
-cat(glue("  After type standardisation: {nrow(df):,} rows\n\n"))
+cat(glue("  After type standardisation: {format(nrow(df), big.mark = ',')} rows\n\n"))
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -84,7 +95,7 @@ df <- df %>%
     country_name = countrycode(ref_area, "iso3c", "country.name",   warn = FALSE),
     continent    = countrycode(ref_area, "iso3c", "continent",       warn = FALSE),
     region_wb    = countrycode(ref_area, "iso3c", "region",          warn = FALSE),
-    income_group = countrycode(ref_area, "iso3c", "income",          warn = FALSE)
+    income_group = countrycode(ref_area, "iso3c", "wb",          warn = FALSE)
   ) %>%
   # Drop rows that couldn't be matched to a real country
   filter(!is.na(country_name))
@@ -111,8 +122,8 @@ df <- df %>%
   ungroup()
 
 n_removed <- n_before - nrow(df)
-cat(glue("  Duplicate rows removed: {n_removed:,}\n"))
-cat(glue("  Rows remaining:         {nrow(df):,}\n\n"))
+cat(glue("  Duplicate rows removed: {format(n_removed, big.mark = ',')}\n"))
+cat(glue("  Rows remaining:         {format(nrow(df), big.mark = ',')}\n\n"))
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -180,7 +191,7 @@ df_long <- df %>%
   arrange(ref_area, indicator_code, time_period)
 
 write_csv(df_long, "data/clean/unicef_long.csv")
-cat(glue("  💾 Saved: data/clean/unicef_long.csv  ({nrow(df_long):,} rows)\n\n"))
+cat(glue("  💾 Saved: data/clean/unicef_long.csv  ({format(nrow(df_long), big.mark = ',')} rows)\n\n"))
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -197,7 +208,7 @@ df_national <- df_long %>%
     wealth_quintile == "total"
   )
 
-cat(glue("  National-total rows: {nrow(df_national):,}\n\n"))
+cat(glue("  National-total rows: {format(nrow(df_national), big.mark = ',')}\n\n"))
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -212,7 +223,7 @@ df_latest <- df_national %>%
   slice_max(order_by = time_period, n = 1, with_ties = FALSE) %>%
   ungroup()
 
-cat(glue("  Snapshot rows: {nrow(df_latest):,}\n"))
+cat(glue("  Snapshot rows: {format(nrow(df_latest), big.mark = ',')}\n"))
 cat(glue("  Countries:     {n_distinct(df_latest$ref_area)}\n"))
 write_csv(df_latest, "data/clean/unicef_latest_snapshot.csv")
 cat("  💾 Saved: data/clean/unicef_latest_snapshot.csv\n\n")
@@ -312,7 +323,7 @@ df_trends <- df_national %>%
          time_period, obs_value)
 
 write_csv(df_trends, "data/clean/unicef_trends.csv")
-cat(glue("  Trend panel: {nrow(df_trends):,} rows\n"))
+cat(glue("  Trend panel: {format(nrow(df_trends), big.mark = ',')} rows\n"))
 cat("  💾 Saved: data/clean/unicef_trends.csv\n\n")
 
 

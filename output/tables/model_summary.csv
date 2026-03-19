@@ -1,0 +1,5 @@
+model,type,outcome,approach
+Model A,OLS Regression,log(U5MR),Multivariable + bivariate screening
+Model B,Mixed-Effects (lme4),log(U5MR) over time,Random intercept + slope by country
+Model C,K-Means Clustering,Country welfare profile,PCA + K-means on all indicators
+Model D,Random Forest,U5MR (continuous),"500 trees, permutation importance"

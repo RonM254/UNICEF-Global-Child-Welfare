@@ -52,11 +52,13 @@ missing_heat <- df_latest %>%
 p1 <- missing_heat %>%
   left_join(manifest %>% select(code, domain, label),
             by = c("indicator_code" = "code")) %>%
-  mutate(label = str_wrap(label, 30)) %>%
+  mutate(
+    label = str_wrap(label, 30)
+  ) %>%
   ggplot(aes(x = region_wb, y = reorder(label, has_data),
              fill = factor(has_data))) +
   geom_tile(colour = "white", linewidth = 0.4) +
-  facet_grid(domain ~ ., scales = "free_y", space = "free_y") +
+  # facet_grid(domain ~ ., scales = "free_y", space = "free_y") +
   scale_fill_manual(values = c("0" = "#FFCCCC", "1" = "#1CABE2"),
                     labels = c("Missing", "Available")) +
   scale_x_discrete(guide = guide_axis(angle = 40)) +
@@ -276,32 +278,41 @@ edu_gender <- df_long %>%
   group_by(ref_area, country_name, continent, income_group, sex) %>%
   slice_max(time_period, n = 1, with_ties = FALSE) %>%
   ungroup() %>%
-  pivot_wider(names_from = sex, values_from = obs_value) %>%
-  filter(!is.na(female), !is.na(male))
+  pivot_wider(names_from = sex, values_from = obs_value)
 
-p7 <- edu_gender %>%
-  ggplot(aes(x = male, y = female, colour = continent)) +
-  geom_abline(slope = 1, intercept = 0, linetype = "dashed",
-              colour = "#888888", linewidth = 0.8) +
-  geom_point(aes(size = income_group == "Low income"), alpha = 0.75) +
-  geom_text_repel(
-    data = . %>% filter(abs(female - male) > 8 | female > 25),
-    aes(label = country_name), size = 2.8, max.overlaps = 15
-  ) +
-  scale_colour_brewer(palette = "Set1") +
-  scale_size_manual(values = c(2, 4), guide = "none") +
-  annotate("text", x = 5, y = 45, label = "Girls more excluded →",
-           colour = "#E2231A", size = 3.5, fontface = "italic") +
-  annotate("text", x = 45, y = 5, label = "← Boys more excluded",
-           colour = "#374EA2", size = 3.5, fontface = "italic") +
-  labs(
-    title    = "Primary Out-of-School Rate: Girls vs Boys",
-    subtitle = "Points above dashed line = girls more excluded than boys",
-    x        = "Boys out-of-school rate (%)",
-    y        = "Girls out-of-school rate (%)",
-    colour   = "Continent",
-    caption  = "Source: UNICEF SDMX API | Most recent year per country"
-  )
+if (!all(c("female", "male") %in% names(edu_gender))) {
+  cat("⚠️  Skipping Plot 7: no female/male disaggregation available for the selected education indicator.\n")
+  p7 <- ggplot() +
+    theme_void() +
+    labs(title = "Plot 7 skipped: no female/male disaggregation available")
+} else {
+  edu_gender <- edu_gender %>%
+    filter(!is.na(female), !is.na(male))
+
+  p7 <- edu_gender %>%
+    ggplot(aes(x = male, y = female, colour = continent)) +
+    geom_abline(slope = 1, intercept = 0, linetype = "dashed",
+                colour = "#888888", linewidth = 0.8) +
+    geom_point(aes(size = income_group == "Low income"), alpha = 0.75) +
+    geom_text_repel(
+      data = . %>% filter(abs(female - male) > 8 | female > 25),
+      aes(label = country_name), size = 2.8, max.overlaps = 15
+    ) +
+    scale_colour_brewer(palette = "Set1") +
+    scale_size_manual(values = c(2, 4), guide = "none") +
+    annotate("text", x = 5, y = 45, label = "Girls more excluded →",
+             colour = "#E2231A", size = 3.5, fontface = "italic") +
+    annotate("text", x = 45, y = 5, label = "← Boys more excluded",
+             colour = "#374EA2", size = 3.5, fontface = "italic") +
+    labs(
+      title    = "Primary Out-of-School Rate: Girls vs Boys",
+      subtitle = "Points above dashed line = girls more excluded than boys",
+      x        = "Boys out-of-school rate (%)",
+      y        = "Girls out-of-school rate (%)",
+      colour   = "Continent",
+      caption  = "Source: UNICEF SDMX API | Most recent year per country"
+    )
+}
 
 save_plot(p7, "07_education_gender_parity.png", width = 12, height = 8)
 

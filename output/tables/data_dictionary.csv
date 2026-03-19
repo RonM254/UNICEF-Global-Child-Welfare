@@ -1,0 +1,7 @@
+file,description,rows,notes
+data/raw/raw_all_indicators.csv,"All raw API pulls, concatenated",69461,"Unfiltered, all disaggregations"
+data/clean/unicef_long.csv,Cleaned long-format data,51975,"All disaggregations, validated countries"
+data/clean/unicef_latest_snapshot.csv,Most recent obs per country per indicator,1748,National totals only
+data/clean/unicef_wide.csv,Wide format: one row per country,190,"Most recent year, non-sparse indicators"
+data/clean/unicef_model_ready.csv,Wide + median-imputed,190,Ready for regression & clustering
+data/clean/unicef_trends.csv,"Time-series panel, key indicators",1713,"National totals, 8 key indicators"

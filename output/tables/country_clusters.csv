@@ -1,0 +1,189 @@
+ref_area,country_name,continent,region_wb,income_group,cluster
+AFG,Afghanistan,Asia,South Asia,AFG,C2
+AGO,Angola,Africa,Sub-Saharan Africa,AGO,C2
+ALB,Albania,Europe,Europe & Central Asia,ALB,C1
+ARE,United Arab Emirates,Asia,Middle East & North Africa,ARE,C1
+ARG,Argentina,Americas,Latin America & Caribbean,ARG,C1
+ARM,Armenia,Asia,Europe & Central Asia,ARM,C1
+ATG,Antigua & Barbuda,Americas,Latin America & Caribbean,ATG,C1
+AUS,Australia,Oceania,East Asia & Pacific,AUS,C1
+AUT,Austria,Europe,Europe & Central Asia,AUT,C1
+AZE,Azerbaijan,Asia,Europe & Central Asia,AZE,C1
+BDI,Burundi,Africa,Sub-Saharan Africa,BDI,C2
+BEL,Belgium,Europe,Europe & Central Asia,BEL,C1
+BEN,Benin,Africa,Sub-Saharan Africa,BEN,C2
+BFA,Burkina Faso,Africa,Sub-Saharan Africa,BFA,C2
+BGD,Bangladesh,Asia,South Asia,BGD,C1
+BGR,Bulgaria,Europe,Europe & Central Asia,BGR,C1
+BHR,Bahrain,Asia,Middle East & North Africa,BHR,C1
+BHS,Bahamas,Americas,Latin America & Caribbean,BHS,C1
+BIH,Bosnia & Herzegovina,Europe,Europe & Central Asia,BIH,C1
+BLR,Belarus,Europe,Europe & Central Asia,BLR,C1
+BLZ,Belize,Americas,Latin America & Caribbean,BLZ,C1
+BOL,Bolivia,Americas,Latin America & Caribbean,BOL,C1
+BRA,Brazil,Americas,Latin America & Caribbean,BRA,C1
+BRB,Barbados,Americas,Latin America & Caribbean,BRB,C1
+BRN,Brunei,Asia,East Asia & Pacific,BRN,C1
+BTN,Bhutan,Asia,South Asia,BTN,C1
+BWA,Botswana,Africa,Sub-Saharan Africa,BWA,C1
+CAF,Central African Republic,Africa,Sub-Saharan Africa,CAF,C2
+CAN,Canada,Americas,North America,CAN,C1
+CHE,Switzerland,Europe,Europe & Central Asia,CHE,C1
+CHL,Chile,Americas,Latin America & Caribbean,CHL,C1
+CHN,China,Asia,East Asia & Pacific,CHN,C1
+CIV,Côte d’Ivoire,Africa,Sub-Saharan Africa,CIV,C2
+CMR,Cameroon,Africa,Sub-Saharan Africa,CMR,C2
+COD,Congo - Kinshasa,Africa,Sub-Saharan Africa,COD,C2
+COG,Congo - Brazzaville,Africa,Sub-Saharan Africa,COG,C1
+COL,Colombia,Americas,Latin America & Caribbean,COL,C1
+COM,Comoros,Africa,Sub-Saharan Africa,COM,C1
+CPV,Cape Verde,Africa,Sub-Saharan Africa,CPV,C1
+CRI,Costa Rica,Americas,Latin America & Caribbean,CRI,C1
+CUB,Cuba,Americas,Latin America & Caribbean,CUB,C1
+CYP,Cyprus,Asia,Europe & Central Asia,CYP,C1
+CZE,Czechia,Europe,Europe & Central Asia,CZE,C1
+DEU,Germany,Europe,Europe & Central Asia,DEU,C1
+DJI,Djibouti,Africa,Middle East & North Africa,DJI,C1
+DNK,Denmark,Europe,Europe & Central Asia,DNK,C1
+DOM,Dominican Republic,Americas,Latin America & Caribbean,DOM,C1
+DZA,Algeria,Africa,Middle East & North Africa,DZA,C1
+ECU,Ecuador,Americas,Latin America & Caribbean,ECU,C1
+EGY,Egypt,Africa,Middle East & North Africa,EGY,C1
+ERI,Eritrea,Africa,Sub-Saharan Africa,ERI,C2
+ESP,Spain,Europe,Europe & Central Asia,ESP,C1
+EST,Estonia,Europe,Europe & Central Asia,EST,C1
+ETH,Ethiopia,Africa,Sub-Saharan Africa,ETH,C2
+FIN,Finland,Europe,Europe & Central Asia,FIN,C1
+FJI,Fiji,Oceania,East Asia & Pacific,FJI,C1
+FRA,France,Europe,Europe & Central Asia,FRA,C1
+FSM,Micronesia (Federated States of),Oceania,East Asia & Pacific,FSM,C1
+GAB,Gabon,Africa,Sub-Saharan Africa,GAB,C1
+GBR,United Kingdom,Europe,Europe & Central Asia,GBR,C1
+GEO,Georgia,Asia,Europe & Central Asia,GEO,C1
+GHA,Ghana,Africa,Sub-Saharan Africa,GHA,C2
+GIN,Guinea,Africa,Sub-Saharan Africa,GIN,C2
+GMB,Gambia,Africa,Sub-Saharan Africa,GMB,C2
+GNB,Guinea-Bissau,Africa,Sub-Saharan Africa,GNB,C2
+GNQ,Equatorial Guinea,Africa,Sub-Saharan Africa,GNQ,C1
+GRC,Greece,Europe,Europe & Central Asia,GRC,C1
+GRD,Grenada,Americas,Latin America & Caribbean,GRD,C1
+GTM,Guatemala,Americas,Latin America & Caribbean,GTM,C2
+GUY,Guyana,Americas,Latin America & Caribbean,GUY,C1
+HND,Honduras,Americas,Latin America & Caribbean,HND,C1
+HRV,Croatia,Europe,Europe & Central Asia,HRV,C1
+HTI,Haiti,Americas,Latin America & Caribbean,HTI,C2
+HUN,Hungary,Europe,Europe & Central Asia,HUN,C1
+IDN,Indonesia,Asia,East Asia & Pacific,IDN,C1
+IND,India,Asia,South Asia,IND,C1
+IRL,Ireland,Europe,Europe & Central Asia,IRL,C1
+IRN,Iran,Asia,Middle East & North Africa,IRN,C1
+IRQ,Iraq,Asia,Middle East & North Africa,IRQ,C1
+ISL,Iceland,Europe,Europe & Central Asia,ISL,C1
+ISR,Israel,Asia,Middle East & North Africa,ISR,C1
+ITA,Italy,Europe,Europe & Central Asia,ITA,C1
+JAM,Jamaica,Americas,Latin America & Caribbean,JAM,C1
+JOR,Jordan,Asia,Middle East & North Africa,JOR,C1
+JPN,Japan,Asia,East Asia & Pacific,JPN,C1
+KAZ,Kazakhstan,Asia,Europe & Central Asia,KAZ,C1
+KEN,Kenya,Africa,Sub-Saharan Africa,KEN,C1
+KGZ,Kyrgyzstan,Asia,Europe & Central Asia,KGZ,C1
+KHM,Cambodia,Asia,East Asia & Pacific,KHM,C1
+KIR,Kiribati,Oceania,East Asia & Pacific,KIR,C1
+KOR,South Korea,Asia,East Asia & Pacific,KOR,C1
+KWT,Kuwait,Asia,Middle East & North Africa,KWT,C1
+LAO,Laos,Asia,East Asia & Pacific,LAO,C1
+LBN,Lebanon,Asia,Middle East & North Africa,LBN,C1
+LBR,Liberia,Africa,Sub-Saharan Africa,LBR,C2
+LBY,Libya,Africa,Middle East & North Africa,LBY,C1
+LCA,St. Lucia,Americas,Latin America & Caribbean,LCA,C1
+LKA,Sri Lanka,Asia,South Asia,LKA,C1
+LSO,Lesotho,Africa,Sub-Saharan Africa,LSO,C1
+LTU,Lithuania,Europe,Europe & Central Asia,LTU,C1
+LUX,Luxembourg,Europe,Europe & Central Asia,LUX,C1
+LVA,Latvia,Europe,Europe & Central Asia,LVA,C1
+MAR,Morocco,Africa,Middle East & North Africa,MAR,C1
+MDA,Moldova,Europe,Europe & Central Asia,MDA,C1
+MDG,Madagascar,Africa,Sub-Saharan Africa,MDG,C2
+MDV,Maldives,Asia,South Asia,MDV,C1
+MEX,Mexico,Americas,Latin America & Caribbean,MEX,C1
+MHL,Marshall Islands,Oceania,East Asia & Pacific,MHL,C1
+MKD,North Macedonia,Europe,Europe & Central Asia,MKD,C1
+MLI,Mali,Africa,Sub-Saharan Africa,MLI,C2
+MLT,Malta,Europe,Middle East & North Africa,MLT,C1
+MMR,Myanmar (Burma),Asia,East Asia & Pacific,MMR,C1
+MNE,Montenegro,Europe,Europe & Central Asia,MNE,C1
+MNG,Mongolia,Asia,East Asia & Pacific,MNG,C1
+MOZ,Mozambique,Africa,Sub-Saharan Africa,MOZ,C2
+MRT,Mauritania,Africa,Sub-Saharan Africa,MRT,C2
+MUS,Mauritius,Africa,Sub-Saharan Africa,MUS,C1
+MWI,Malawi,Africa,Sub-Saharan Africa,MWI,C2
+MYS,Malaysia,Asia,East Asia & Pacific,MYS,C1
+NAM,Namibia,Africa,Sub-Saharan Africa,NAM,C1
+NER,Niger,Africa,Sub-Saharan Africa,NER,C2
+NGA,Nigeria,Africa,Sub-Saharan Africa,NGA,C2
+NIC,Nicaragua,Americas,Latin America & Caribbean,NIC,C1
+NLD,Netherlands,Europe,Europe & Central Asia,NLD,C1
+NOR,Norway,Europe,Europe & Central Asia,NOR,C1
+NPL,Nepal,Asia,South Asia,NPL,C1
+NRU,Nauru,Oceania,East Asia & Pacific,NRU,C1
+NZL,New Zealand,Oceania,East Asia & Pacific,NZL,C1
+OMN,Oman,Asia,Middle East & North Africa,OMN,C1
+PAK,Pakistan,Asia,South Asia,PAK,C2
+PAN,Panama,Americas,Latin America & Caribbean,PAN,C1
+PER,Peru,Americas,Latin America & Caribbean,PER,C1
+PHL,Philippines,Asia,East Asia & Pacific,PHL,C1
+PNG,Papua New Guinea,Oceania,East Asia & Pacific,PNG,C1
+POL,Poland,Europe,Europe & Central Asia,POL,C1
+PRK,North Korea,Asia,East Asia & Pacific,PRK,C1
+PRT,Portugal,Europe,Europe & Central Asia,PRT,C1
+PRY,Paraguay,Americas,Latin America & Caribbean,PRY,C1
+PSE,Palestinian Territories,Asia,Middle East & North Africa,PSE,C1
+QAT,Qatar,Asia,Middle East & North Africa,QAT,C1
+ROU,Romania,Europe,Europe & Central Asia,ROU,C1
+RUS,Russia,Europe,Europe & Central Asia,RUS,C1
+RWA,Rwanda,Africa,Sub-Saharan Africa,RWA,C2
+SAU,Saudi Arabia,Asia,Middle East & North Africa,SAU,C1
+SDN,Sudan,Africa,Sub-Saharan Africa,SDN,C2
+SEN,Senegal,Africa,Sub-Saharan Africa,SEN,C2
+SGP,Singapore,Asia,East Asia & Pacific,SGP,C1
+SLB,Solomon Islands,Oceania,East Asia & Pacific,SLB,C1
+SLE,Sierra Leone,Africa,Sub-Saharan Africa,SLE,C2
+SLV,El Salvador,Americas,Latin America & Caribbean,SLV,C1
+SOM,Somalia,Africa,Sub-Saharan Africa,SOM,C2
+SRB,Serbia,Europe,Europe & Central Asia,SRB,C1
+SSD,South Sudan,Africa,Sub-Saharan Africa,SSD,C2
+STP,São Tomé & Príncipe,Africa,Sub-Saharan Africa,STP,C1
+SUR,Suriname,Americas,Latin America & Caribbean,SUR,C1
+SVK,Slovakia,Europe,Europe & Central Asia,SVK,C1
+SVN,Slovenia,Europe,Europe & Central Asia,SVN,C1
+SWE,Sweden,Europe,Europe & Central Asia,SWE,C1
+SWZ,Eswatini,Africa,Sub-Saharan Africa,SWZ,C1
+SYC,Seychelles,Africa,Sub-Saharan Africa,SYC,C1
+SYR,Syria,Asia,Middle East & North Africa,SYR,C1
+TCA,Turks & Caicos Islands,Americas,Latin America & Caribbean,TCA,C1
+TCD,Chad,Africa,Sub-Saharan Africa,TCD,C2
+TGO,Togo,Africa,Sub-Saharan Africa,TGO,C2
+THA,Thailand,Asia,East Asia & Pacific,THA,C1
+TJK,Tajikistan,Asia,Europe & Central Asia,TJK,C1
+TKM,Turkmenistan,Asia,Europe & Central Asia,TKM,C1
+TLS,Timor-Leste,Asia,East Asia & Pacific,TLS,C2
+TON,Tonga,Oceania,East Asia & Pacific,TON,C1
+TTO,Trinidad & Tobago,Americas,Latin America & Caribbean,TTO,C1
+TUN,Tunisia,Africa,Middle East & North Africa,TUN,C1
+TUR,Turkey,Asia,Europe & Central Asia,TUR,C1
+TUV,Tuvalu,Oceania,East Asia & Pacific,TUV,C1
+TZA,Tanzania,Africa,Sub-Saharan Africa,TZA,C2
+UGA,Uganda,Africa,Sub-Saharan Africa,UGA,C2
+UKR,Ukraine,Europe,Europe & Central Asia,UKR,C1
+URY,Uruguay,Americas,Latin America & Caribbean,URY,C1
+USA,United States,Americas,North America,USA,C1
+UZB,Uzbekistan,Asia,Europe & Central Asia,UZB,C1
+VCT,St. Vincent & Grenadines,Americas,Latin America & Caribbean,VCT,C1
+VEN,Venezuela,Americas,Latin America & Caribbean,VEN,C1
+VNM,Vietnam,Asia,East Asia & Pacific,VNM,C1
+VUT,Vanuatu,Oceania,East Asia & Pacific,VUT,C1
+WSM,Samoa,Oceania,East Asia & Pacific,WSM,C1
+YEM,Yemen,Asia,Middle East & North Africa,YEM,C2
+ZAF,South Africa,Africa,Sub-Saharan Africa,ZAF,C1
+ZMB,Zambia,Africa,Sub-Saharan Africa,ZMB,C2
+ZWE,Zimbabwe,Africa,Sub-Saharan Africa,ZWE,C1
