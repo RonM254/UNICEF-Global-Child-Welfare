@@ -1,0 +1,751 @@
+iso3,country,period,geo_type,indicator,indicator_name,value,unit,unit_name,sex,age,wealth_quintile,residence,maternal_edu_lvl,lower_bound,upper_bound,obs_status,obs_status_name,data_source,ref_period,country_notes,indicator_code,indicator_label,domain
+AFG,Afghanistan,2015,0,ED_ANAR_L1,NA,63.700001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+AGO,Angola,2016,0,ED_ANAR_L1,NA,75.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+ALB,Albania,2018,0,ED_ANAR_L1,NA,90.119217,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+ARG,Argentina,2020,0,ED_ANAR_L1,NA,98.181023,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+ARM,Armenia,2016,0,ED_ANAR_L1,NA,95.427887,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+AZE,Azerbaijan,2011,0,ED_ANAR_L1,NA,67.699997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS-style 2011,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+BDI,Burundi,2017,0,ED_ANAR_L1,NA,82.113747,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016-17,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+BEN,Benin,2018,0,ED_ANAR_L1,NA,68.300003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+BFA,Burkina Faso,2010,0,ED_ANAR_L1,NA,51.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2010,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+BGD,Bangladesh,2019,0,ED_ANAR_L1,NA,85.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+BIH,Bosnia & Herzegovina,2012,0,ED_ANAR_L1,NA,96.063164,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2011-12,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+BLR,Belarus,2020,0,ED_ANAR_L1,NA,93.287956,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+BLZ,Belize,2016,0,ED_ANAR_L1,NA,95.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015-16,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+BOL,Bolivia,2016,0,ED_ANAR_L1,NA,95.484772,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Encuesta de DemografÃ­a y Salud (EDSA) 2016,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+BRA,Brazil,2019,0,ED_ANAR_L1,NA,93.934273,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,PNAD 2019,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+BRB,Barbados,2012,0,ED_ANAR_L1,NA,99.468857,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+BTN,Bhutan,2012,0,ED_ANAR_L1,NA,95.199997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Living Standard Survey 2012,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+BWA,Botswana,2010,0,ED_ANAR_L1,NA,90,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Core Welfare Indicators Survey 2009-10,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+CAF,Central African Republic,2019,0,ED_ANAR_L1,NA,72.757393,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+CHL,Chile,2017,0,ED_ANAR_L1,NA,88.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,CASEN 2017,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+CHN,China,2015,0,ED_ANAR_L1,NA,94.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,National Population Sample Survey 2015,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+CIV,Côte d’Ivoire,2016,0,ED_ANAR_L1,NA,76.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2016,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+CMR,Cameroon,2018,0,ED_ANAR_L1,NA,83.994049,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+COD,Congo - Kinshasa,2018,0,ED_ANAR_L1,NA,78.300873,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017-18,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+COG,Congo - Brazzaville,2015,0,ED_ANAR_L1,NA,96.546753,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014-15,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+COL,Colombia,2015,0,ED_ANAR_L1,NA,94.199997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+COM,Comoros,2012,0,ED_ANAR_L1,NA,84.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+CRI,Costa Rica,2018,0,ED_ANAR_L1,NA,95.647469,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+CUB,Cuba,2019,0,ED_ANAR_L1,NA,98.836533,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+DJI,Djibouti,2012,0,ED_ANAR_L1,NA,69.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,EnquÃÂªte Djiboutienne AuprÃÂ¨s des MÃÂ©nages pour les Indicateurs Sociaux 2012,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+DOM,Dominican Republic,2019,0,ED_ANAR_L1,NA,96.488403,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+DZA,Algeria,2020,0,ED_ANAR_L1,NA,97.08477,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+ECU,Ecuador,2019,0,ED_ANAR_L1,NA,95.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,GEPH-ENEMDU-DICIEMBRE - 2019,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+EGY,Egypt,2014,0,ED_ANAR_L1,NA,96.802277,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+ERI,Eritrea,2010,0,ED_ANAR_L1,NA,81,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Eritrean Population and Health Survey 2010,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+ETH,Ethiopia,2016,0,ED_ANAR_L1,NA,68.184059,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+GAB,Gabon,2012,0,ED_ANAR_L1,NA,97.699997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+GEO,Georgia,2018,0,ED_ANAR_L1,NA,97.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+GHA,Ghana,2018,0,ED_ANAR_L1,NA,80.937157,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017-18,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+GIN,Guinea,2018,0,ED_ANAR_L1,NA,66.13343,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+GMB,Gambia,2018,0,ED_ANAR_L1,NA,78.099998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+GNB,Guinea-Bissau,2019,0,ED_ANAR_L1,NA,68.683777,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+GTM,Guatemala,2015,0,ED_ANAR_L1,NA,93.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014-15,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+GUY,Guyana,2020,0,ED_ANAR_L1,NA,96.484734,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+HND,Honduras,2019,0,ED_ANAR_L1,NA,94.798317,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+HTI,Haiti,2017,0,ED_ANAR_L1,NA,84.239754,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016-17,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+IDN,Indonesia,2017,0,ED_ANAR_L1,NA,93.460854,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+IND,India,2016,0,ED_ANAR_L1,NA,95.199997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+IRN,Iran,2011,0,ED_ANAR_L1,NA,96.68,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Iran's Multiple Indicator Demographic and Health Survey 2010-11,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+IRQ,Iraq,2018,0,ED_ANAR_L1,NA,91.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+JAM,Jamaica,2011,0,ED_ANAR_L1,NA,98,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2011,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+JOR,Jordan,2018,0,ED_ANAR_L1,NA,97.359253,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+KAZ,Kazakhstan,2015,0,ED_ANAR_L1,NA,99.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+KEN,Kenya,2014,0,ED_ANAR_L1,NA,85.445877,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+KGZ,Kyrgyzstan,2018,0,ED_ANAR_L1,NA,98.699997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+KHM,Cambodia,2014,0,ED_ANAR_L1,NA,92.834877,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+KIR,Kiribati,2019,0,ED_ANAR_L1,NA,95.985329,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+LAO,Laos,2017,0,ED_ANAR_L1,NA,89.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+LBR,Liberia,2013,0,ED_ANAR_L1,NA,42.692242,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+LCA,St. Lucia,2012,0,ED_ANAR_L1,NA,99.51078,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+LKA,Sri Lanka,2016,0,ED_ANAR_L1,NA,95.707069,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+LSO,Lesotho,2018,0,ED_ANAR_L1,NA,96.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+MDA,Moldova,2012,0,ED_ANAR_L1,NA,98.699997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+MDG,Madagascar,2018,0,ED_ANAR_L1,NA,76.099998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+MDV,Maldives,2017,0,ED_ANAR_L1,NA,94.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016-17,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+MEX,Mexico,2018,0,ED_ANAR_L1,NA,98.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,ENIGH 2018,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+MKD,North Macedonia,2019,0,ED_ANAR_L1,NA,98.029938,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+MLI,Mali,2015,0,ED_ANAR_L1,NA,53.099998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+MMR,Myanmar (Burma),2016,0,ED_ANAR_L1,NA,92.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+MNE,Montenegro,2018,0,ED_ANAR_L1,NA,95.169182,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+MNG,Mongolia,2018,0,ED_ANAR_L1,NA,96.099998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+MOZ,Mozambique,2011,0,ED_ANAR_L1,NA,71.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2011,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+MRT,Mauritania,2015,0,ED_ANAR_L1,NA,59.48296,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+MWI,Malawi,2016,0,ED_ANAR_L1,NA,93.699997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+NAM,Namibia,2013,0,ED_ANAR_L1,NA,92.285759,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+NER,Niger,2012,0,ED_ANAR_L1,NA,50.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+NGA,Nigeria,2018,0,ED_ANAR_L1,NA,66.699997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+NIU,Niue,2011,0,ED_ANAR_L1,NA,100,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Census of Population and Housing 2011,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+NPL,Nepal,2019,0,ED_ANAR_L1,NA,74.488167,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+NRU,Nauru,2011,0,ED_ANAR_L1,NA,97.300003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Population and Housing Census 2011,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+OMN,Oman,2014,0,ED_ANAR_L1,NA,97.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+PAK,Pakistan,2018,0,ED_ANAR_L1,NA,61.93465,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+PAN,Panama,2013,0,ED_ANAR_L1,NA,97.099998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2013,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+PER,Peru,2014,0,ED_ANAR_L1,NA,91.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,"Indicadores de EducaciÃÂ³n por Departamentos, 2004-14",NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+PHL,Philippines,2017,0,ED_ANAR_L1,NA,94.327377,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+PRK,North Korea,2017,0,ED_ANAR_L1,NA,96.699997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+PRY,Paraguay,2017,0,ED_ANAR_L1,NA,98.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Encuesta Permanente de Hogares 2017,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+PSE,Palestinian Territories,2020,0,ED_ANAR_L1,NA,97.83918,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+QAT,Qatar,2012,0,ED_ANAR_L1,NA,96.410896,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+ROU,Romania,2016,0,ED_ANAR_L1,NA,91.57,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Institute of Educational Sciences and UNICEF 2015-2016,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+RWA,Rwanda,2015,0,ED_ANAR_L1,NA,94.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014-15,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+SDN,Sudan,2014,0,ED_ANAR_L1,NA,68.097023,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+SEN,Senegal,2019,0,ED_ANAR_L1,NA,61.024841,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2019,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+SLB,Solomon Islands,2015,0,ED_ANAR_L1,NA,66,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+SLE,Sierra Leone,2017,0,ED_ANAR_L1,NA,81.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+SLV,El Salvador,2014,0,ED_ANAR_L1,NA,95.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+SRB,Serbia,2019,0,ED_ANAR_L1,NA,97.191017,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+SSD,South Sudan,2010,0,ED_ANAR_L1,NA,23.48708,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2010,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+STP,São Tomé & Príncipe,2019,0,ED_ANAR_L1,NA,89.70739,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+SUR,Suriname,2018,0,ED_ANAR_L1,NA,96.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+SWZ,Eswatini,2014,0,ED_ANAR_L1,NA,97.699997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+TCA,Turks & Caicos Islands,2020,0,ED_ANAR_L1,NA,97.154297,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+TCD,Chad,2019,0,ED_ANAR_L1,NA,42.960449,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+TGO,Togo,2017,0,ED_ANAR_L1,NA,91.206093,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+THA,Thailand,2019,0,ED_ANAR_L1,NA,95.553833,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+TJK,Tajikistan,2017,0,ED_ANAR_L1,NA,97.66156,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+TKM,Turkmenistan,2019,0,ED_ANAR_L1,NA,98.079948,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+TLS,Timor-Leste,2016,0,ED_ANAR_L1,NA,89.824738,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+TON,Tonga,2019,0,ED_ANAR_L1,NA,97.025726,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+TUN,Tunisia,2018,0,ED_ANAR_L1,NA,96.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+TUR,Turkey,2013,0,ED_ANAR_L1,NA,95.436943,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS style 2013,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+TUV,Tuvalu,2020,0,ED_ANAR_L1,NA,82.274963,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+TZA,Tanzania,2016,0,ED_ANAR_L1,NA,80.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+UGA,Uganda,2016,0,ED_ANAR_L1,NA,84.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+UKR,Ukraine,2012,0,ED_ANAR_L1,NA,99.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+UNICEF_EAP,NA,2022,1,ED_ANAR_L1,NA,94.576877,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+UNICEF_EECA,NA,2022,1,ED_ANAR_L1,NA,95.19966,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+UNICEF_ESA,NA,2022,1,ED_ANAR_L1,NA,79.054312,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+UNICEF_LAC,NA,2022,1,ED_ANAR_L1,NA,95.39537,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+UNICEF_MENA,NA,2022,1,ED_ANAR_L1,NA,93.776772,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+UNICEF_SA,NA,2022,1,ED_ANAR_L1,NA,87.937212,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+UNICEF_SSA,NA,2022,1,ED_ANAR_L1,NA,73.979677,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+UNICEF_WCA,NA,2022,1,ED_ANAR_L1,NA,68.663309,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+UNSDG_LDC,NA,2022,1,ED_ANAR_L1,NA,74.326148,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+URY,Uruguay,2013,0,ED_ANAR_L1,NA,97.123093,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012-13,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+VNM,Vietnam,2014,0,ED_ANAR_L1,NA,97.72538,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+VUT,Vanuatu,2013,0,ED_ANAR_L1,NA,77.199997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+WORLD,NA,2022,0,ED_ANAR_L1,NA,86.752208,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+WSM,Samoa,2020,0,ED_ANAR_L1,NA,90.620743,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+YEM,Yemen,2013,0,ED_ANAR_L1,NA,76.416313,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2013,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+ZAF,South Africa,2016,0,ED_ANAR_L1,NA,98.461983,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+ZMB,Zambia,2018,0,ED_ANAR_L1,NA,84.099167,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+ZWE,Zimbabwe,2019,0,ED_ANAR_L1,NA,90.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+XKX,NA,2020,0,ED_ANAR_L1,NA,96.1,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ANAR_L1,Out-of-school rate (primary),EDU
+AFG,Afghanistan,2015,0,ED_ANAR_L2,NA,38.299999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+AGO,Angola,2016,0,ED_ANAR_L2,NA,31.4,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+ALB,Albania,2018,0,ED_ANAR_L2,NA,95.1241,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+ARG,Argentina,2020,0,ED_ANAR_L2,NA,89.400009,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+ARM,Armenia,2016,0,ED_ANAR_L2,NA,94.179199,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+BDI,Burundi,2017,0,ED_ANAR_L2,NA,24.197029,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016-17,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+BEN,Benin,2018,0,ED_ANAR_L2,NA,30.4,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+BFA,Burkina Faso,2010,0,ED_ANAR_L2,NA,18,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2010,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+BGD,Bangladesh,2019,0,ED_ANAR_L2,NA,57.799999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+BIH,Bosnia & Herzegovina,2012,0,ED_ANAR_L2,NA,95.099998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2011-12,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+BLR,Belarus,2020,0,ED_ANAR_L2,NA,93.276657,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+BLZ,Belize,2011,0,ED_ANAR_L2,NA,28.6,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2011,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+BOL,Bolivia,2016,0,ED_ANAR_L2,NA,71.724739,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Encuesta de DemografÃ­a y Salud (EDSA) 2016,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+BRA,Brazil,2019,0,ED_ANAR_L2,NA,85.031647,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,PNAD 2019,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+BRB,Barbados,2012,0,ED_ANAR_L2,NA,88.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+BTN,Bhutan,2010,0,ED_ANAR_L2,NA,52.799999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2010,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+CAF,Central African Republic,2019,0,ED_ANAR_L2,NA,13.31035,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+CHL,Chile,2017,0,ED_ANAR_L2,NA,59.799999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,CASEN 2017,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+CHN,China,2015,0,ED_ANAR_L2,NA,73.300003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,National Population Sample Survey 2015,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+CIV,Côte d’Ivoire,2016,0,ED_ANAR_L2,NA,40.25758,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2016,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+CMR,Cameroon,2018,0,ED_ANAR_L2,NA,52.398941,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+COD,Congo - Kinshasa,2018,0,ED_ANAR_L2,NA,31.965599,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017-18,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+COG,Congo - Brazzaville,2015,0,ED_ANAR_L2,NA,64.672989,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014-15,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+COL,Colombia,2015,0,ED_ANAR_L2,NA,77.300003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+COM,Comoros,2012,0,ED_ANAR_L2,NA,48.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+CRI,Costa Rica,2018,0,ED_ANAR_L2,NA,79.595047,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+CUB,Cuba,2019,0,ED_ANAR_L2,NA,94.620277,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+DOM,Dominican Republic,2019,0,ED_ANAR_L2,NA,79.689911,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+DZA,Algeria,2020,0,ED_ANAR_L2,NA,85.201317,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+ECU,Ecuador,2019,0,ED_ANAR_L2,NA,83.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,GEPH-ENEMDU-DICIEMBRE - 2019,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+EGY,Egypt,2014,0,ED_ANAR_L2,NA,84.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+ERI,Eritrea,2010,0,ED_ANAR_L2,NA,59.099998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,EPHS 2010,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+ETH,Ethiopia,2016,0,ED_ANAR_L2,NA,27.211821,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+GAB,Gabon,2012,0,ED_ANAR_L2,NA,54.799999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+GEO,Georgia,2018,0,ED_ANAR_L2,NA,96,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+GHA,Ghana,2018,0,ED_ANAR_L2,NA,40.93626,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017-18,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+GIN,Guinea,2018,0,ED_ANAR_L2,NA,31.911381,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+GMB,Gambia,2018,0,ED_ANAR_L2,NA,44.200001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+GNB,Guinea-Bissau,2019,0,ED_ANAR_L2,NA,9.5710955,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+GTM,Guatemala,2015,0,ED_ANAR_L2,NA,51.799999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014-15,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+GUY,Guyana,2020,0,ED_ANAR_L2,NA,89.986519,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+HND,Honduras,2019,0,ED_ANAR_L2,NA,59.896961,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+HTI,Haiti,2017,0,ED_ANAR_L2,NA,28.422279,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016-17,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+IDN,Indonesia,2017,0,ED_ANAR_L2,NA,89.218353,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+IND,India,2016,0,ED_ANAR_L2,NA,80.099998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+IRQ,Iraq,2018,0,ED_ANAR_L2,NA,57.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+JAM,Jamaica,2011,0,ED_ANAR_L2,NA,92,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2011,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+JOR,Jordan,2018,0,ED_ANAR_L2,NA,89.080589,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+KAZ,Kazakhstan,2015,0,ED_ANAR_L2,NA,99.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+KEN,Kenya,2014,0,ED_ANAR_L2,NA,42.200001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+KGZ,Kyrgyzstan,2018,0,ED_ANAR_L2,NA,96.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+KHM,Cambodia,2014,0,ED_ANAR_L2,NA,50.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+KIR,Kiribati,2019,0,ED_ANAR_L2,NA,81.019676,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+LAO,Laos,2017,0,ED_ANAR_L2,NA,60.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+LBR,Liberia,2013,0,ED_ANAR_L2,NA,14.1,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+LCA,St. Lucia,2012,0,ED_ANAR_L2,NA,92.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+LKA,Sri Lanka,2016,0,ED_ANAR_L2,NA,92.432388,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+LSO,Lesotho,2018,0,ED_ANAR_L2,NA,54.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+MDA,Moldova,2012,0,ED_ANAR_L2,NA,96.300003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+MDG,Madagascar,2018,0,ED_ANAR_L2,NA,27.200001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+MDV,Maldives,2017,0,ED_ANAR_L2,NA,83.699997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016-17,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+MEX,Mexico,2018,0,ED_ANAR_L2,NA,89.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,ENIGH 2018,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+MKD,North Macedonia,2019,0,ED_ANAR_L2,NA,97.18486,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+MLI,Mali,2015,0,ED_ANAR_L2,NA,33.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+MMR,Myanmar (Burma),2016,0,ED_ANAR_L2,NA,69,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+MNE,Montenegro,2018,0,ED_ANAR_L2,NA,93.219353,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+MNG,Mongolia,2018,0,ED_ANAR_L2,NA,93,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+MOZ,Mozambique,2011,0,ED_ANAR_L2,NA,15.8,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2011,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+MRT,Mauritania,2015,0,ED_ANAR_L2,NA,28.518311,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+MWI,Malawi,2016,0,ED_ANAR_L2,NA,28,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+NAM,Namibia,2013,0,ED_ANAR_L2,NA,60.299999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+NER,Niger,2012,0,ED_ANAR_L2,NA,19.299999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+NGA,Nigeria,2018,0,ED_ANAR_L2,NA,44.799999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+NPL,Nepal,2019,0,ED_ANAR_L2,NA,50.266861,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+PAK,Pakistan,2018,0,ED_ANAR_L2,NA,33.165501,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+PAN,Panama,2013,0,ED_ANAR_L2,NA,82,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2013,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+PER,Peru,2012,0,ED_ANAR_L2,NA,85.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+PHL,Philippines,2017,0,ED_ANAR_L2,NA,74.142227,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+PRK,North Korea,2017,0,ED_ANAR_L2,NA,96.099998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+PRY,Paraguay,2017,0,ED_ANAR_L2,NA,79.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Encuesta Permanente de Hogares 2017,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+PSE,Palestinian Territories,2020,0,ED_ANAR_L2,NA,95.050049,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+QAT,Qatar,2012,0,ED_ANAR_L2,NA,93.416656,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+ROU,Romania,2016,0,ED_ANAR_L2,NA,90.040001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Institute of Educational Sciences and UNICEF 2015-2016,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+RWA,Rwanda,2015,0,ED_ANAR_L2,NA,29.6,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014-15,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+SDN,Sudan,2014,0,ED_ANAR_L2,NA,31.200001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+SEN,Senegal,2019,0,ED_ANAR_L2,NA,31.007021,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2019,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+SLE,Sierra Leone,2017,0,ED_ANAR_L2,NA,36.200001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+SLV,El Salvador,2014,0,ED_ANAR_L2,NA,71,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+SRB,Serbia,2019,0,ED_ANAR_L2,NA,98.616203,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+SSD,South Sudan,2010,0,ED_ANAR_L2,NA,4.6999998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2010,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+STP,São Tomé & Príncipe,2019,0,ED_ANAR_L2,NA,55.32164,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+SUR,Suriname,2018,0,ED_ANAR_L2,NA,62.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+TCA,Turks & Caicos Islands,2020,0,ED_ANAR_L2,NA,92.538727,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+TCD,Chad,2019,0,ED_ANAR_L2,NA,14.32042,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+TGO,Togo,2017,0,ED_ANAR_L2,NA,53.065281,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+THA,Thailand,2019,0,ED_ANAR_L2,NA,86.723267,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+TJK,Tajikistan,2017,0,ED_ANAR_L2,NA,97.159416,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+TKM,Turkmenistan,2019,0,ED_ANAR_L2,NA,97.542152,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+TLS,Timor-Leste,2016,0,ED_ANAR_L2,NA,54.163811,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+TON,Tonga,2019,0,ED_ANAR_L2,NA,89.730003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+TUN,Tunisia,2018,0,ED_ANAR_L2,NA,82,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+TUV,Tuvalu,2020,0,ED_ANAR_L2,NA,74.863762,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+TZA,Tanzania,2016,0,ED_ANAR_L2,NA,27.700001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+UGA,Uganda,2016,0,ED_ANAR_L2,NA,19.4,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+UKR,Ukraine,2012,0,ED_ANAR_L2,NA,98.300003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+UNICEF_EAP,NA,2022,1,ED_ANAR_L2,NA,77.154703,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+UNICEF_ESA,NA,2022,1,ED_ANAR_L2,NA,31.158956,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+UNICEF_LAC,NA,2022,1,ED_ANAR_L2,NA,81.673667,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+UNICEF_MENA,NA,2022,1,ED_ANAR_L2,NA,74.488569,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+UNICEF_SA,NA,2022,1,ED_ANAR_L2,NA,70.299108,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+UNICEF_SSA,NA,2022,1,ED_ANAR_L2,NA,34.070348,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+UNICEF_WCA,NA,2022,1,ED_ANAR_L2,NA,37.085533,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+UNSDG_LDC,NA,2022,1,ED_ANAR_L2,NA,34.38731,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+URY,Uruguay,2013,0,ED_ANAR_L2,NA,76,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012-13,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+VNM,Vietnam,2014,0,ED_ANAR_L2,NA,90.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+WORLD,NA,2022,0,ED_ANAR_L2,NA,64.796516,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+WSM,Samoa,2020,0,ED_ANAR_L2,NA,80.542908,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+YEM,Yemen,2013,0,ED_ANAR_L2,NA,38.799999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+ZAF,South Africa,2016,0,ED_ANAR_L2,NA,85.188957,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+ZMB,Zambia,2018,0,ED_ANAR_L2,NA,45.842289,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+ZWE,Zimbabwe,2019,0,ED_ANAR_L2,NA,51.700001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+XKX,NA,2020,0,ED_ANAR_L2,NA,93.7,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ANAR_L2,Out-of-school rate (lower secondary),EDU
+AFG,Afghanistan,2015,0,ED_CR_L1,NA,53.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+AGO,Angola,2016,0,ED_CR_L1,NA,59.849659,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+ALB,Albania,2018,0,ED_CR_L1,NA,94.92128,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+ARG,Argentina,2020,0,ED_CR_L1,NA,96.839119,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+ARM,Armenia,2016,0,ED_CR_L1,NA,99.266441,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+BDI,Burundi,2017,0,ED_CR_L1,NA,50.099998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016-17,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+BEN,Benin,2018,0,ED_CR_L1,NA,47.672329,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+BFA,Burkina Faso,2010,0,ED_CR_L1,NA,30.700001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2010,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+BGD,Bangladesh,2019,0,ED_CR_L1,NA,82.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+BIH,Bosnia & Herzegovina,2012,0,ED_CR_L1,NA,99.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2011-12,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+BLR,Belarus,2020,0,ED_CR_L1,NA,99.932289,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+BLZ,Belize,2016,0,ED_CR_L1,NA,95.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015-16,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+BOL,Bolivia,2016,0,ED_CR_L1,NA,92.354889,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Encuesta de DemografÃ­a y Salud (EDSA) 2016,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+BRA,Brazil,2019,0,ED_CR_L1,NA,95.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,PNAD 2019,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+BRB,Barbados,2012,0,ED_CR_L1,NA,98.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+BTN,Bhutan,2010,0,ED_CR_L1,NA,68.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2010,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+BWA,Botswana,2017,0,ED_CR_L1,NA,96.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Botswana Demographic Survey 2017,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+CAF,Central African Republic,2019,0,ED_CR_L1,NA,26.755501,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+CHL,Chile,2017,0,ED_CR_L1,NA,96.28756,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,CASEN 2017,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+CHN,China,2015,0,ED_CR_L1,NA,97.099998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,National Population Sample Survey 2015,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+CIV,Côte d’Ivoire,2016,0,ED_CR_L1,NA,56.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2016,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+CMR,Cameroon,2018,0,ED_CR_L1,NA,74.272621,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+COD,Congo - Kinshasa,2018,0,ED_CR_L1,NA,66.674828,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017-18,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+COG,Congo - Brazzaville,2015,0,ED_CR_L1,NA,79.976921,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014-15,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+COL,Colombia,2015,0,ED_CR_L1,NA,93,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+COM,Comoros,2012,0,ED_CR_L1,NA,76,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+CRI,Costa Rica,2018,0,ED_CR_L1,NA,98.153358,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+CUB,Cuba,2019,0,ED_CR_L1,NA,99.658493000000007,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+DOM,Dominican Republic,2019,0,ED_CR_L1,NA,90.565987,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+DZA,Algeria,2020,0,ED_CR_L1,NA,94.708633,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+ECU,Ecuador,2019,0,ED_CR_L1,NA,98.199997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,GEPH-ENEMDU-DICIEMBRE - 2019,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+EGY,Egypt,2014,0,ED_CR_L1,NA,91.040314,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+ETH,Ethiopia,2016,0,ED_CR_L1,NA,47.4454,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+GAB,Gabon,2012,0,ED_CR_L1,NA,70.586723,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+GEO,Georgia,2018,0,ED_CR_L1,NA,99.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+GHA,Ghana,2018,0,ED_CR_L1,NA,70.957199,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017-18,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+GIN,Guinea,2018,0,ED_CR_L1,NA,44.649391,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+GMB,Gambia,2013,0,ED_CR_L1,NA,62.08604,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+GNB,Guinea-Bissau,2019,0,ED_CR_L1,NA,27.22732,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+GTM,Guatemala,2015,0,ED_CR_L1,NA,78.057869,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014-15,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+GUY,Guyana,2020,0,ED_CR_L1,NA,97.366203,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+HND,Honduras,2019,0,ED_CR_L1,NA,87.283363,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+HTI,Haiti,2017,0,ED_CR_L1,NA,53.601479,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016-17,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+IDN,Indonesia,2017,0,ED_CR_L1,NA,96.637947,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+IND,India,2016,0,ED_CR_L1,NA,91.450996,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+IRQ,Iraq,2018,0,ED_CR_L1,NA,75.699997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+JAM,Jamaica,2011,0,ED_CR_L1,NA,99.300003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2011,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+JOR,Jordan,2018,0,ED_CR_L1,NA,96.470284,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+KAZ,Kazakhstan,2015,0,ED_CR_L1,NA,99.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+KEN,Kenya,2014,0,ED_CR_L1,NA,79,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+KGZ,Kyrgyzstan,2018,0,ED_CR_L1,NA,99.199997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+KHM,Cambodia,2014,0,ED_CR_L1,NA,73.300003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+KIR,Kiribati,2019,0,ED_CR_L1,NA,94.086327,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+LAO,Laos,2017,0,ED_CR_L1,NA,83.433311,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+LBR,Liberia,2013,0,ED_CR_L1,NA,34.200001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+LCA,St. Lucia,2012,0,ED_CR_L1,NA,99.099998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+LKA,Sri Lanka,2016,0,ED_CR_L1,NA,98.957878,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+LSO,Lesotho,2018,0,ED_CR_L1,NA,79.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+MDA,Moldova,2012,0,ED_CR_L1,NA,99.0895,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+MDG,Madagascar,2018,0,ED_CR_L1,NA,55.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+MEX,Mexico,2018,0,ED_CR_L1,NA,97.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,ENIGH 2018,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+MKD,North Macedonia,2019,0,ED_CR_L1,NA,98.280487,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+MLI,Mali,2015,0,ED_CR_L1,NA,45.200001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+MMR,Myanmar (Burma),2016,0,ED_CR_L1,NA,83.093033,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+MNE,Montenegro,2018,0,ED_CR_L1,NA,96.030838,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+MNG,Mongolia,2014,0,ED_CR_L1,NA,97.365547,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2013-14,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+MOZ,Mozambique,2011,0,ED_CR_L1,NA,41.358231,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2011,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+MRT,Mauritania,2015,0,ED_CR_L1,NA,62.90905,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+MWI,Malawi,2016,0,ED_CR_L1,NA,46.700001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+NAM,Namibia,2013,0,ED_CR_L1,NA,80.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+NER,Niger,2012,0,ED_CR_L1,NA,29.052469,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+NGA,Nigeria,2018,0,ED_CR_L1,NA,70.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+NPL,Nepal,2019,0,ED_CR_L1,NA,81.818573,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+PAK,Pakistan,2018,0,ED_CR_L1,NA,59.639839,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+PAN,Panama,2013,0,ED_CR_L1,NA,95.099998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2013,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+PER,Peru,2012,0,ED_CR_L1,NA,95,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+PHL,Philippines,2017,0,ED_CR_L1,NA,91.587219,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+PRK,North Korea,2017,0,ED_CR_L1,NA,100,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+PRY,Paraguay,2017,0,ED_CR_L1,NA,94,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Encuesta Permanente de Hogares 2017,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+PSE,Palestinian Territories,2020,0,ED_CR_L1,NA,99.505386,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+RWA,Rwanda,2015,0,ED_CR_L1,NA,54.299999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014-15,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+SDN,Sudan,2014,0,ED_CR_L1,NA,64.774208,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+SEN,Senegal,2019,0,ED_CR_L1,NA,47.144711,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2019,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+SLE,Sierra Leone,2017,0,ED_CR_L1,NA,64.199997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+SLV,El Salvador,2014,0,ED_CR_L1,NA,86.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+SRB,Serbia,2019,0,ED_CR_L1,NA,99.861427,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+SSD,South Sudan,2010,0,ED_CR_L1,NA,24.529499,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2010,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+STP,São Tomé & Príncipe,2019,0,ED_CR_L1,NA,87.149773,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+SUR,Suriname,2018,0,ED_CR_L1,NA,85.052254,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+SWZ,Eswatini,2014,0,ED_CR_L1,NA,70.351669,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+TCA,Turks & Caicos Islands,2020,0,ED_CR_L1,NA,98.711311,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+TCD,Chad,2019,0,ED_CR_L1,NA,26.965361,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+TGO,Togo,2017,0,ED_CR_L1,NA,79.827332,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+THA,Thailand,2019,0,ED_CR_L1,NA,98.642647,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+TJK,Tajikistan,2017,0,ED_CR_L1,NA,98.471497,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+TKM,Turkmenistan,2019,0,ED_CR_L1,NA,100,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+TLS,Timor-Leste,2016,0,ED_CR_L1,NA,80.68618,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+TON,Tonga,2019,0,ED_CR_L1,NA,98.213547,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+TUN,Tunisia,2018,0,ED_CR_L1,NA,95,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+TUR,Turkey,2013,0,ED_CR_L1,NA,98.4263,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS style 2013,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+TUV,Tuvalu,2020,0,ED_CR_L1,NA,99.146782,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+TZA,Tanzania,2016,0,ED_CR_L1,NA,79.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+UGA,Uganda,2016,0,ED_CR_L1,NA,41.188141,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+UKR,Ukraine,2012,0,ED_CR_L1,NA,99.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+UNICEF_EAP,NA,2022,1,ED_CR_L1,NA,95.871518,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+UNICEF_EECA,NA,2022,1,ED_CR_L1,NA,98.977589,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+UNICEF_ESA,NA,2022,1,ED_CR_L1,NA,62.114317,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+UNICEF_LAC,NA,2022,1,ED_CR_L1,NA,93.806183,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+UNICEF_MENA,NA,2022,1,ED_CR_L1,NA,85.126117,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+UNICEF_SA,NA,2022,1,ED_CR_L1,NA,84.449403,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+UNICEF_SSA,NA,2022,1,ED_CR_L1,NA,61.520157,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+UNICEF_WCA,NA,2022,1,ED_CR_L1,NA,60.901471,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+UNSDG_LDC,NA,2022,1,ED_CR_L1,NA,58.369756,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+URY,Uruguay,2013,0,ED_CR_L1,NA,97.390633,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012-13,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+VNM,Vietnam,2014,0,ED_CR_L1,NA,96.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+WORLD,NA,2022,0,ED_CR_L1,NA,81.803677,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+WSM,Samoa,2020,0,ED_CR_L1,NA,97.68605,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+YEM,Yemen,2013,0,ED_CR_L1,NA,62.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+ZAF,South Africa,2016,0,ED_CR_L1,NA,96.309448,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+ZMB,Zambia,2018,0,ED_CR_L1,NA,72.170639,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+ZWE,Zimbabwe,2019,0,ED_CR_L1,NA,88.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+XKX,NA,2020,0,ED_CR_L1,NA,98.4,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L1,Completion rate (primary),EDU
+AFG,Afghanistan,2015,0,ED_CR_L2,NA,37.217079,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+AGO,Angola,2016,0,ED_CR_L2,NA,36.50642,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+ALB,Albania,2018,0,ED_CR_L2,NA,97.671013,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+ARG,Argentina,2020,0,ED_CR_L2,NA,79.316093,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+ARM,Armenia,2016,0,ED_CR_L2,NA,97.058952,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+BDI,Burundi,2017,0,ED_CR_L2,NA,22.200001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016-17,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+BEN,Benin,2018,0,ED_CR_L2,NA,18.63559,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+BFA,Burkina Faso,2010,0,ED_CR_L2,NA,9,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2010,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+BGD,Bangladesh,2019,0,ED_CR_L2,NA,64.699997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+BIH,Bosnia & Herzegovina,2012,0,ED_CR_L2,NA,96.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2011-12,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+BLR,Belarus,2020,0,ED_CR_L2,NA,98.800743,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+BLZ,Belize,2016,0,ED_CR_L2,NA,60.299999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015-16,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+BOL,Bolivia,2016,0,ED_CR_L2,NA,82.905907,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Encuesta de DemografÃ­a y Salud (EDSA) 2016,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+BRA,Brazil,2019,0,ED_CR_L2,NA,84.699997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,PNAD 2019,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+BRB,Barbados,2012,0,ED_CR_L2,NA,98,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+BTN,Bhutan,2010,0,ED_CR_L2,NA,38.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2010,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+BWA,Botswana,2017,0,ED_CR_L2,NA,91.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Botswana Demographic Survey 2017,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+CAF,Central African Republic,2019,0,ED_CR_L2,NA,12.26978,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+CHL,Chile,2017,0,ED_CR_L2,NA,95.600967,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,CASEN 2017,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+CHN,China,2015,0,ED_CR_L2,NA,93.199997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,National Population Sample Survey 2015,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+CIV,Côte d’Ivoire,2016,0,ED_CR_L2,NA,28.299999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2016,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+CMR,Cameroon,2018,0,ED_CR_L2,NA,47.42281,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+COD,Congo - Kinshasa,2018,0,ED_CR_L2,NA,54.386219,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017-18,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+COG,Congo - Brazzaville,2015,0,ED_CR_L2,NA,50.33802,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014-15,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+COL,Colombia,2015,0,ED_CR_L2,NA,77.607498,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+COM,Comoros,2012,0,ED_CR_L2,NA,46,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+CRI,Costa Rica,2018,0,ED_CR_L2,NA,72.890152,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+CUB,Cuba,2019,0,ED_CR_L2,NA,94.091927,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+DOM,Dominican Republic,2019,0,ED_CR_L2,NA,76.727829,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+DZA,Algeria,2020,0,ED_CR_L2,NA,68.905968,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+ECU,Ecuador,2019,0,ED_CR_L2,NA,90.199997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,GEPH-ENEMDU-DICIEMBRE - 2019,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+EGY,Egypt,2014,0,ED_CR_L2,NA,80.363083,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+ETH,Ethiopia,2016,0,ED_CR_L2,NA,21.065941,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+GAB,Gabon,2012,0,ED_CR_L2,NA,32.460979,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+GEO,Georgia,2018,0,ED_CR_L2,NA,97.699997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+GHA,Ghana,2018,0,ED_CR_L2,NA,47.422539,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017-18,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+GIN,Guinea,2018,0,ED_CR_L2,NA,25.398821,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+GMB,Gambia,2013,0,ED_CR_L2,NA,48.697842,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+GNB,Guinea-Bissau,2019,0,ED_CR_L2,NA,17.050091,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+GTM,Guatemala,2015,0,ED_CR_L2,NA,48.24213,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014-15,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+GUY,Guyana,2020,0,ED_CR_L2,NA,83.254868,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+HND,Honduras,2019,0,ED_CR_L2,NA,54.185829,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+HTI,Haiti,2017,0,ED_CR_L2,NA,35.051491,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016-17,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+IDN,Indonesia,2017,0,ED_CR_L2,NA,88.078247,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+IND,India,2016,0,ED_CR_L2,NA,80.885002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+IRQ,Iraq,2018,0,ED_CR_L2,NA,46.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+JAM,Jamaica,2011,0,ED_CR_L2,NA,96.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2011,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+JOR,Jordan,2018,0,ED_CR_L2,NA,86.989372,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+KAZ,Kazakhstan,2015,0,ED_CR_L2,NA,99.699997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+KEN,Kenya,2014,0,ED_CR_L2,NA,64.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+KGZ,Kyrgyzstan,2018,0,ED_CR_L2,NA,98.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+KHM,Cambodia,2014,0,ED_CR_L2,NA,40,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+KIR,Kiribati,2019,0,ED_CR_L2,NA,78.095062,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+LAO,Laos,2017,0,ED_CR_L2,NA,53.540642,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MIC 2017,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+LBR,Liberia,2013,0,ED_CR_L2,NA,26.1,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+LCA,St. Lucia,2012,0,ED_CR_L2,NA,91.810768,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+LKA,Sri Lanka,2016,0,ED_CR_L2,NA,95.144829,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+LSO,Lesotho,2018,0,ED_CR_L2,NA,44.299999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+MDA,Moldova,2012,0,ED_CR_L2,NA,96.520393,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+MDG,Madagascar,2018,0,ED_CR_L2,NA,26.4,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+MEX,Mexico,2018,0,ED_CR_L2,NA,88.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,ENIGH 2018,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+MKD,North Macedonia,2019,0,ED_CR_L2,NA,93.983742,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+MLI,Mali,2015,0,ED_CR_L2,NA,30.299999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+MMR,Myanmar (Burma),2015,0,ED_CR_L2,NA,44.812,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+MNE,Montenegro,2018,0,ED_CR_L2,NA,94.674019,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+MNG,Mongolia,2014,0,ED_CR_L2,NA,89.729523,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2013-14,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+MOZ,Mozambique,2011,0,ED_CR_L2,NA,12.62386,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2011,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+MRT,Mauritania,2015,0,ED_CR_L2,NA,45.948299,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+MWI,Malawi,2016,0,ED_CR_L2,NA,22.200001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+NAM,Namibia,2013,0,ED_CR_L2,NA,55.700001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+NER,Niger,2012,0,ED_CR_L2,NA,5.8079791,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+NGA,Nigeria,2018,0,ED_CR_L2,NA,62.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+NPL,Nepal,2019,0,ED_CR_L2,NA,73.09626,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+PAK,Pakistan,2018,0,ED_CR_L2,NA,49.58477,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+PAN,Panama,2013,0,ED_CR_L2,NA,77.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2013,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+PER,Peru,2012,0,ED_CR_L2,NA,82.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+PHL,Philippines,2017,0,ED_CR_L2,NA,81.121292,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+PRK,North Korea,2017,0,ED_CR_L2,NA,99.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+PRY,Paraguay,2017,0,ED_CR_L2,NA,80,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Encuesta Permanente de Hogares 2017,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+PSE,Palestinian Territories,2020,0,ED_CR_L2,NA,86.03743,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+RWA,Rwanda,2015,0,ED_CR_L2,NA,27.9,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014-15,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+SDN,Sudan,2014,0,ED_CR_L2,NA,50.347809,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+SEN,Senegal,2019,0,ED_CR_L2,NA,29.03483,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2019,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+SLE,Sierra Leone,2017,0,ED_CR_L2,NA,44.200001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+SLV,El Salvador,2014,0,ED_CR_L2,NA,73.300003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+SRB,Serbia,2019,0,ED_CR_L2,NA,99.528503,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+SSD,South Sudan,2010,0,ED_CR_L2,NA,15.11,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2010,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+STP,São Tomé & Príncipe,2019,0,ED_CR_L2,NA,59.905949,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+SUR,Suriname,2018,0,ED_CR_L2,NA,49.374489,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+SWZ,Eswatini,2014,0,ED_CR_L2,NA,50.470829,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+TCA,Turks & Caicos Islands,2020,0,ED_CR_L2,NA,98.842407,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+TCD,Chad,2019,0,ED_CR_L2,NA,13.19732,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+TGO,Togo,2017,0,ED_CR_L2,NA,47.39201,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+THA,Thailand,2019,0,ED_CR_L2,NA,86.207672,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+TJK,Tajikistan,2017,0,ED_CR_L2,NA,94.18676,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+TKM,Turkmenistan,2019,0,ED_CR_L2,NA,98.990723,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+TLS,Timor-Leste,2016,0,ED_CR_L2,NA,66.03978,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+TON,Tonga,2019,0,ED_CR_L2,NA,70.879173,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+TUN,Tunisia,2018,0,ED_CR_L2,NA,74.199997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+TUR,Turkey,2013,0,ED_CR_L2,NA,93.942863,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS style 2013,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+TUV,Tuvalu,2020,0,ED_CR_L2,NA,81.838333,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+TZA,Tanzania,2015,0,ED_CR_L2,NA,28.6,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+UGA,Uganda,2016,0,ED_CR_L2,NA,24.91172,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+UKR,Ukraine,2012,0,ED_CR_L2,NA,99.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+UNICEF_EAP,NA,2022,1,ED_CR_L2,NA,87.450164,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+UNICEF_EECA,NA,2022,1,ED_CR_L2,NA,96.522509,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+UNICEF_ESA,NA,2022,1,ED_CR_L2,NA,33.273518,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+UNICEF_LAC,NA,2022,1,ED_CR_L2,NA,81.29313,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+UNICEF_MENA,NA,2022,1,ED_CR_L2,NA,67.928842,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+UNICEF_SA,NA,2022,1,ED_CR_L2,NA,74.042451,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+UNICEF_SSA,NA,2022,1,ED_CR_L2,NA,38.196439,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+UNICEF_WCA,NA,2022,1,ED_CR_L2,NA,43.287231,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+UNSDG_LDC,NA,2022,1,ED_CR_L2,NA,35.153719,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+URY,Uruguay,2013,0,ED_CR_L2,NA,68.528961,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012-13,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+VNM,Vietnam,2014,0,ED_CR_L2,NA,83.699997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+WORLD,NA,2022,0,ED_CR_L2,NA,69.757032,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+WSM,Samoa,2020,0,ED_CR_L2,NA,96.769867,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+YEM,Yemen,2013,0,ED_CR_L2,NA,46.299999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+ZAF,South Africa,2016,0,ED_CR_L2,NA,88.452599,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+ZMB,Zambia,2018,0,ED_CR_L2,NA,51.646271,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+ZWE,Zimbabwe,2019,0,ED_CR_L2,NA,48.599998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+XKX,NA,2020,0,ED_CR_L2,NA,96.4,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L2,Completion rate (lower secondary),EDU
+AFG,Afghanistan,2015,0,ED_CR_L3,NA,22.89534,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+AGO,Angola,2016,0,ED_CR_L3,NA,18.7439,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+ALB,Albania,2018,0,ED_CR_L3,NA,77.94796,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+ARG,Argentina,2020,0,ED_CR_L3,NA,60.195518,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+ARM,Armenia,2016,0,ED_CR_L3,NA,74.582832,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+BDI,Burundi,2017,0,ED_CR_L3,NA,3.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016-17,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+BEN,Benin,2018,0,ED_CR_L3,NA,8.4086723,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+BFA,Burkina Faso,2010,0,ED_CR_L3,NA,3.9000001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2010,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+BGD,Bangladesh,2019,0,ED_CR_L3,NA,29.4,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+BIH,Bosnia & Herzegovina,2012,0,ED_CR_L3,NA,92.199997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2011-12,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+BLR,Belarus,2020,0,ED_CR_L3,NA,98.108932,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+BLZ,Belize,2016,0,ED_CR_L3,NA,49.200001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015-16,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+BOL,Bolivia,2016,0,ED_CR_L3,NA,65.755737,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Encuesta de DemografÃ­a y Salud (EDSA) 2016,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+BRA,Brazil,2019,0,ED_CR_L3,NA,69.699997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,PNAD 2019,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+BRB,Barbados,2012,0,ED_CR_L3,NA,93.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+BTN,Bhutan,2010,0,ED_CR_L3,NA,21.1,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2010,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+BWA,Botswana,2017,0,ED_CR_L3,NA,60.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Botswana Demographic Survey 2017,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+CAF,Central African Republic,2019,0,ED_CR_L3,NA,6.217989,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+CHL,Chile,2017,0,ED_CR_L3,NA,85.579773,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,CASEN 2017,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+CHN,China,2015,0,ED_CR_L3,NA,65,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,National Population Sample Survey 2015,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+CIV,Côte d’Ivoire,2017,0,ED_CR_L3,NA,15.8,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2016-17,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+CMR,Cameroon,2018,0,ED_CR_L3,NA,22.98877,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+COD,Congo - Kinshasa,2018,0,ED_CR_L3,NA,31.136499,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017-18,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+COG,Congo - Brazzaville,2015,0,ED_CR_L3,NA,23.26103,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014-15,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+COL,Colombia,2015,0,ED_CR_L3,NA,73.92572,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+COM,Comoros,2012,0,ED_CR_L3,NA,28.299999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+CRI,Costa Rica,2018,0,ED_CR_L3,NA,57.958618,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+CUB,Cuba,2019,0,ED_CR_L3,NA,58.634781,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+DOM,Dominican Republic,2019,0,ED_CR_L3,NA,60.69688,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+DZA,Algeria,2020,0,ED_CR_L3,NA,46.431679,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+ECU,Ecuador,2019,0,ED_CR_L3,NA,78.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,GEPH-ENEMDU-DICIEMBRE - 2019,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+EGY,Egypt,2014,0,ED_CR_L3,NA,41.8937,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+ETH,Ethiopia,2016,0,ED_CR_L3,NA,12.27563,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+GAB,Gabon,2012,0,ED_CR_L3,NA,13.74806,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+GEO,Georgia,2018,0,ED_CR_L3,NA,80.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+GHA,Ghana,2018,0,ED_CR_L3,NA,10.04279,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017-18,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+GIN,Guinea,2018,0,ED_CR_L3,NA,16.25728,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+GMB,Gambia,2013,0,ED_CR_L3,NA,30.369619,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+GNB,Guinea-Bissau,2019,0,ED_CR_L3,NA,10.77863,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+GTM,Guatemala,2015,0,ED_CR_L3,NA,26.215269,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014-15,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+GUY,Guyana,2020,0,ED_CR_L3,NA,61.344212,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+HND,Honduras,2019,0,ED_CR_L3,NA,33.002911,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+HTI,Haiti,2017,0,ED_CR_L3,NA,16.754721,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016-17,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+IDN,Indonesia,2017,0,ED_CR_L3,NA,63.147881,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+IND,India,2016,0,ED_CR_L3,NA,42.951,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+IRQ,Iraq,2018,0,ED_CR_L3,NA,44.299999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+JAM,Jamaica,2011,0,ED_CR_L3,NA,81.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2011,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+JOR,Jordan,2018,0,ED_CR_L3,NA,55.72213,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+KAZ,Kazakhstan,2015,0,ED_CR_L3,NA,95.199997,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+KEN,Kenya,2014,0,ED_CR_L3,NA,40.799999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+KGZ,Kyrgyzstan,2018,0,ED_CR_L3,NA,86.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+KHM,Cambodia,2014,0,ED_CR_L3,NA,19.9,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+KIR,Kiribati,2019,0,ED_CR_L3,NA,16.509899,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+LAO,Laos,2017,0,ED_CR_L3,NA,31.058281,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+LBR,Liberia,2013,0,ED_CR_L3,NA,13.4,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+LCA,St. Lucia,2012,0,ED_CR_L3,NA,80.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+LKA,Sri Lanka,2016,0,ED_CR_L3,NA,37.65617,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+LSO,Lesotho,2018,0,ED_CR_L3,NA,31.799999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+MDA,Moldova,2012,0,ED_CR_L3,NA,66.812927,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+MDG,Madagascar,2018,0,ED_CR_L3,NA,15.3,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+MEX,Mexico,2018,0,ED_CR_L3,NA,58.200001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,ENIGH 2018,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+MKD,North Macedonia,2019,0,ED_CR_L3,NA,83.012756,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+MLI,Mali,2015,0,ED_CR_L3,NA,16.799999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+MMR,Myanmar (Burma),2015,0,ED_CR_L3,NA,16.796431,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+MNE,Montenegro,2018,0,ED_CR_L3,NA,86.245087,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+MNG,Mongolia,2014,0,ED_CR_L3,NA,66.150703,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2013-14,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+MOZ,Mozambique,2011,0,ED_CR_L3,NA,6.6381321,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2011,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+MRT,Mauritania,2015,0,ED_CR_L3,NA,26.626789,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+MWI,Malawi,2016,0,ED_CR_L3,NA,14,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+NAM,Namibia,2013,0,ED_CR_L3,NA,36.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+NER,Niger,2012,0,ED_CR_L3,NA,2.1817999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+NGA,Nigeria,2018,0,ED_CR_L3,NA,49.200001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+NPL,Nepal,2019,0,ED_CR_L3,NA,27.2705,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+PAK,Pakistan,2018,0,ED_CR_L3,NA,23.43825,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+PAN,Panama,2013,0,ED_CR_L3,NA,62.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2013,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+PER,Peru,2012,0,ED_CR_L3,NA,74.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+PHL,Philippines,2017,0,ED_CR_L3,NA,78.315628,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+PRK,North Korea,2017,0,ED_CR_L3,NA,99.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+PRY,Paraguay,2017,0,ED_CR_L3,NA,63.099998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Encuesta Permanente de Hogares 2017,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+PSE,Palestinian Territories,2020,0,ED_CR_L3,NA,62.43668,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+RWA,Rwanda,2015,0,ED_CR_L3,NA,17.299999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014-15,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+SDN,Sudan,2014,0,ED_CR_L3,NA,30.54019,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+SEN,Senegal,2019,0,ED_CR_L3,NA,10.39117,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2019,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+SLE,Sierra Leone,2017,0,ED_CR_L3,NA,21.700001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+SLV,El Salvador,2014,0,ED_CR_L3,NA,35,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+SRB,Serbia,2019,0,ED_CR_L3,NA,94.427223,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+SSD,South Sudan,2010,0,ED_CR_L3,NA,6.8728471,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2010,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+STP,São Tomé & Príncipe,2019,0,ED_CR_L3,NA,28.512659,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+SUR,Suriname,2018,0,ED_CR_L3,NA,22.25979,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+SWZ,Eswatini,2014,0,ED_CR_L3,NA,32.277821,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+TCA,Turks & Caicos Islands,2020,0,ED_CR_L3,NA,97.688927,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+TCD,Chad,2019,0,ED_CR_L3,NA,4.4250321,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+TGO,Togo,2017,0,ED_CR_L3,NA,21.219419,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+THA,Thailand,2019,0,ED_CR_L3,NA,65.228394,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+TJK,Tajikistan,2017,0,ED_CR_L3,NA,69.537643,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+TKM,Turkmenistan,2019,0,ED_CR_L3,NA,96.93737,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+TLS,Timor-Leste,2016,0,ED_CR_L3,NA,51.95586,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+TON,Tonga,2019,0,ED_CR_L3,NA,50.928162,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+TUN,Tunisia,2018,0,ED_CR_L3,NA,48.700001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+TUR,Turkey,2013,0,ED_CR_L3,NA,47.49535,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS style 2013,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+TUV,Tuvalu,2020,0,ED_CR_L3,NA,52.63641,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+TZA,Tanzania,2015,0,ED_CR_L3,NA,29.299999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+UGA,Uganda,2016,0,ED_CR_L3,NA,16.58814,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+UKR,Ukraine,2012,0,ED_CR_L3,NA,96.800003,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+UNICEF_EAP,NA,2022,1,ED_CR_L3,NA,63.470597,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+UNICEF_EECA,NA,2022,1,ED_CR_L3,NA,63.158592,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+UNICEF_ESA,NA,2022,1,ED_CR_L3,NA,24.483467,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+UNICEF_LAC,NA,2022,1,ED_CR_L3,NA,62.787934,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+UNICEF_MENA,NA,2022,1,ED_CR_L3,NA,42.388599,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+UNICEF_SA,NA,2022,1,ED_CR_L3,NA,38.43864,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+UNICEF_SSA,NA,2022,1,ED_CR_L3,NA,27.139825,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+UNICEF_WCA,NA,2022,1,ED_CR_L3,NA,29.415109,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+UNSDG_LDC,NA,2022,1,ED_CR_L3,NA,21.653922,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+URY,Uruguay,2013,0,ED_CR_L3,NA,37.685638,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012-13,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+VNM,Vietnam,2014,0,ED_CR_L3,NA,55.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+WORLD,NA,2022,0,ED_CR_L3,NA,44.695655,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+WSM,Samoa,2020,0,ED_CR_L3,NA,56.555779,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+YEM,Yemen,2013,0,ED_CR_L3,NA,29.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+ZAF,South Africa,2016,0,ED_CR_L3,NA,48.42963,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+ZMB,Zambia,2018,0,ED_CR_L3,NA,29.66189,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+ZWE,Zimbabwe,2019,0,ED_CR_L3,NA,15.3,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+XKX,NA,2020,0,ED_CR_L3,NA,87.2,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_CR_L3,Completion rate (upper secondary),EDU
+AFG,Afghanistan,2015,0,ED_ROFST_L1,NA,37,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+AGO,Angola,2016,0,ED_ROFST_L1,NA,21.69482,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+ALB,Albania,2018,0,ED_ROFST_L1,NA,2.4000001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+ARG,Argentina,2020,0,ED_ROFST_L1,NA,0.2647399,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+ARM,Armenia,2016,0,ED_ROFST_L1,NA,4.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+BDI,Burundi,2017,0,ED_ROFST_L1,NA,17.700001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016-17,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+BEN,Benin,2018,0,ED_ROFST_L1,NA,31.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+BFA,Burkina Faso,2010,0,ED_ROFST_L1,NA,48.099998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2010,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+BGD,Bangladesh,2019,0,ED_ROFST_L1,NA,6.4000001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+BIH,Bosnia & Herzegovina,2012,0,ED_ROFST_L1,NA,2.9000001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2011-12,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+BLR,Belarus,2020,0,ED_ROFST_L1,NA,0.0836608,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+BLZ,Belize,2016,0,ED_ROFST_L1,NA,2.2,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015-16,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+BOL,Bolivia,2016,0,ED_ROFST_L1,NA,2.78286,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Encuesta de DemografÃ­a y Salud (EDSA) 2016,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+BRA,Brazil,2019,0,ED_ROFST_L1,NA,0.4908559,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,PNAD 2019,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+BRB,Barbados,2012,0,ED_ROFST_L1,NA,0.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+BTN,Bhutan,2010,0,ED_ROFST_L1,NA,7.9000001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2010,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+BWA,Botswana,2017,0,ED_ROFST_L1,NA,1.2,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Botswana Demographic Survey 2017,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+CAF,Central African Republic,2019,0,ED_ROFST_L1,NA,26.461349,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+CHL,Chile,2017,0,ED_ROFST_L1,NA,1.3,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,CASEN 2017,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+CHN,China,2015,0,ED_ROFST_L1,NA,5.1999998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,National Population Sample Survey 2015,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+CIV,Côte d’Ivoire,2016,0,ED_ROFST_L1,NA,23,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2016,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+CMR,Cameroon,2018,0,ED_ROFST_L1,NA,15.33467,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+COD,Congo - Kinshasa,2018,0,ED_ROFST_L1,NA,21.61414,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017-18,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+COG,Congo - Brazzaville,2015,0,ED_ROFST_L1,NA,3.2,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014-15,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+COL,Colombia,2015,0,ED_ROFST_L1,NA,1.9103529,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+COM,Comoros,2012,0,ED_ROFST_L1,NA,14.3,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+CRI,Costa Rica,2018,0,ED_ROFST_L1,NA,1.3445441,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+CUB,Cuba,2019,0,ED_ROFST_L1,NA,0.97699523,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+DOM,Dominican Republic,2019,0,ED_ROFST_L1,NA,2.9887929,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+DZA,Algeria,2020,0,ED_ROFST_L1,NA,1.810739,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+ECU,Ecuador,2019,0,ED_ROFST_L1,NA,1.3,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,GEPH-ENEMDU-DICIEMBRE - 2019,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+EGY,Egypt,2014,0,ED_ROFST_L1,NA,3.0999999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+ETH,Ethiopia,2016,0,ED_ROFST_L1,NA,25.200001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+GAB,Gabon,2012,0,ED_ROFST_L1,NA,3.7,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+GEO,Georgia,2018,0,ED_ROFST_L1,NA,1.2,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+GHA,Ghana,2018,0,ED_ROFST_L1,NA,6.527452,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017-18,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+GIN,Guinea,2018,0,ED_ROFST_L1,NA,34.0812,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+GMB,Gambia,2013,0,ED_ROFST_L1,NA,27.1,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+GNB,Guinea-Bissau,2019,0,ED_ROFST_L1,NA,27.69451,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+GTM,Guatemala,2015,0,ED_ROFST_L1,NA,5.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014-15,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+GUY,Guyana,2020,0,ED_ROFST_L1,NA,2.4254119,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+HND,Honduras,2019,0,ED_ROFST_L1,NA,4.4691091,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+HTI,Haiti,2017,0,ED_ROFST_L1,NA,8.1999998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016-17,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+IDN,Indonesia,2017,0,ED_ROFST_L1,NA,1.477518,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+IND,India,2016,0,ED_ROFST_L1,NA,5.9000001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+IRQ,Iraq,2018,0,ED_ROFST_L1,NA,8.1999998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+JAM,Jamaica,2011,0,ED_ROFST_L1,NA,0.40000001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2011,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+JOR,Jordan,2018,0,ED_ROFST_L1,NA,2.5999999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+KAZ,Kazakhstan,2015,0,ED_ROFST_L1,NA,0.40000001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+KEN,Kenya,2014,0,ED_ROFST_L1,NA,4.5999999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+KGZ,Kyrgyzstan,2018,0,ED_ROFST_L1,NA,1,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+KHM,Cambodia,2014,0,ED_ROFST_L1,NA,6.355988,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+KIR,Kiribati,2019,0,ED_ROFST_L1,NA,3.1963921,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+LAO,Laos,2017,0,ED_ROFST_L1,NA,8,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+LBR,Liberia,2013,0,ED_ROFST_L1,NA,17.4,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+LCA,St. Lucia,2012,0,ED_ROFST_L1,NA,0.30000001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+LKA,Sri Lanka,2016,0,ED_ROFST_L1,NA,2.1108899,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+LSO,Lesotho,2018,0,ED_ROFST_L1,NA,2.7,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+MDA,Moldova,2012,0,ED_ROFST_L1,NA,0.69999999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+MDG,Madagascar,2018,0,ED_ROFST_L1,NA,21.799999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+MDV,Maldives,2017,0,ED_ROFST_L1,NA,1,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016-17,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+MEX,Mexico,2018,0,ED_ROFST_L1,NA,1.2,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,ENIGH 2018,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+MKD,North Macedonia,2019,0,ED_ROFST_L1,NA,1.647368,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018-19,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+MLI,Mali,2015,0,ED_ROFST_L1,NA,47.200001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+MMR,Myanmar (Burma),2016,0,ED_ROFST_L1,NA,6.1999998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+MNE,Montenegro,2018,0,ED_ROFST_L1,NA,3.4429419,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+MNG,Mongolia,2018,0,ED_ROFST_L1,NA,3.5999999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+MOZ,Mozambique,2011,0,ED_ROFST_L1,NA,22.9,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2011,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+MRT,Mauritania,2015,0,ED_ROFST_L1,NA,41.900002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2015,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+MWI,Malawi,2016,0,ED_ROFST_L1,NA,5.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+NAM,Namibia,2013,0,ED_ROFST_L1,NA,4.4000001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+NER,Niger,2012,0,ED_ROFST_L1,NA,49.099998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+NGA,Nigeria,2018,0,ED_ROFST_L1,NA,27.6,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+NPL,Nepal,2019,0,ED_ROFST_L1,NA,5.5592418,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+NRU,Nauru,2011,0,ED_ROFST_L1,NA,2.7,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Population and Housing Census 2011,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+OMN,Oman,2014,0,ED_ROFST_L1,NA,2.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+PAK,Pakistan,2018,0,ED_ROFST_L1,NA,23,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017-18,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+PAN,Panama,2013,0,ED_ROFST_L1,NA,0.89999998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2013,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+PER,Peru,2012,0,ED_ROFST_L1,NA,2.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2012,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+PHL,Philippines,2017,0,ED_ROFST_L1,NA,2.0999999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+PRK,North Korea,2017,0,ED_ROFST_L1,NA,3.3,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+PRY,Paraguay,2017,0,ED_ROFST_L1,NA,0.60000002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Encuesta Permanente de Hogares 2017,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+PSE,Palestinian Territories,2020,0,ED_ROFST_L1,NA,1.39231,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+QAT,Qatar,2012,0,ED_ROFST_L1,NA,2.7,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+ROU,Romania,2016,0,ED_ROFST_L1,NA,8.3999996,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,Institute of Educational Sciences and UNICEF 2015-2016,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+RWA,Rwanda,2015,0,ED_ROFST_L1,NA,5.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2014-15,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+SDN,Sudan,2014,0,ED_ROFST_L1,NA,20.89414,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+SEN,Senegal,2019,0,ED_ROFST_L1,NA,38.758572,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2019,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+SLE,Sierra Leone,2017,0,ED_ROFST_L1,NA,17.299999,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+SLV,El Salvador,2014,0,ED_ROFST_L1,NA,3.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+SRB,Serbia,2019,0,ED_ROFST_L1,NA,0.57079983,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+SSD,South Sudan,2010,0,ED_ROFST_L1,NA,72.400002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2010,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+STP,São Tomé & Príncipe,2019,0,ED_ROFST_L1,NA,3.350034,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+SUR,Suriname,2018,0,ED_ROFST_L1,NA,2.4000001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+SWZ,Eswatini,2014,0,ED_ROFST_L1,NA,1.4,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+TCA,Turks & Caicos Islands,2020,0,ED_ROFST_L1,NA,2.1416891,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+TCD,Chad,2019,0,ED_ROFST_L1,NA,56.82465,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+TGO,Togo,2017,0,ED_ROFST_L1,NA,8.1802692,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2017,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+THA,Thailand,2019,0,ED_ROFST_L1,NA,1.078105,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+TJK,Tajikistan,2017,0,ED_ROFST_L1,NA,1.9,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2017,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+TKM,Turkmenistan,2019,0,ED_ROFST_L1,NA,1.3083791,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+TLS,Timor-Leste,2016,0,ED_ROFST_L1,NA,9.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+TON,Tonga,2019,0,ED_ROFST_L1,NA,3.653002,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+TTO,Trinidad & Tobago,2011,0,ED_ROFST_L1,NA,1.1,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2011,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+TUN,Tunisia,2018,0,ED_ROFST_L1,NA,2.8,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2018,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+TUR,Turkey,2013,0,ED_ROFST_L1,NA,3.8,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS style 2013,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+TUV,Tuvalu,2020,0,ED_ROFST_L1,NA,15.78498,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+TZA,Tanzania,2016,0,ED_ROFST_L1,NA,15.9,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2015-16,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+UGA,Uganda,2016,0,ED_ROFST_L1,NA,8,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+UKR,Ukraine,2012,0,ED_ROFST_L1,NA,1.7,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+UNICEF_EAP,NA,2022,1,ED_ROFST_L1,NA,4.0714954,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+UNICEF_EECA,NA,2022,1,ED_ROFST_L1,NA,2.8187807,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+UNICEF_ESA,NA,2022,1,ED_ROFST_L1,NA,15.948873,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+UNICEF_LAC,NA,2022,1,ED_ROFST_L1,NA,1.6130249,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+UNICEF_MENA,NA,2022,1,ED_ROFST_L1,NA,6.5997376,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+UNICEF_SA,NA,2022,1,ED_ROFST_L1,NA,9.6156775,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+UNICEF_SSA,NA,2022,1,ED_ROFST_L1,NA,21.910587,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+UNICEF_WCA,NA,2022,1,ED_ROFST_L1,NA,28.118398,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+UNSDG_LDC,NA,2022,1,ED_ROFST_L1,NA,21.877387,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+URY,Uruguay,2013,0,ED_ROFST_L1,NA,0.80000001,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2012-13,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+VNM,Vietnam,2014,0,ED_ROFST_L1,NA,1.5,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2014,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+WORLD,NA,2022,0,ED_ROFST_L1,NA,10.797336,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,UNICEF Global Database,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+WSM,Samoa,2020,0,ED_ROFST_L1,NA,6.9254608,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+YEM,Yemen,2013,0,ED_ROFST_L1,NA,23,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2013,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+ZAF,South Africa,2016,0,ED_ROFST_L1,NA,1,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2016,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+ZMB,Zambia,2018,0,ED_ROFST_L1,NA,15.62121,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,DHS 2018,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+ZWE,Zimbabwe,2019,0,ED_ROFST_L1,NA,4.6999998,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU
+XKX,NA,2020,0,ED_ROFST_L1,NA,2.1,%,NA,_T,NA,_T,_T,NA,NA,NA,NA,NA,MICS 2019-20,NA,NA,ED_ROFST_L1,Foundational reading skills (primary),EDU

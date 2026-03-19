@@ -104,10 +104,9 @@ pull_indicator <- function(code, label, start_yr = 2000,
     tryCatch({
       cat(glue("  ⬇️  [{code}] {label}"))
       
-      df <- get_unicef(
-        indicator  = code,
-        start_year = start_yr,
-        end_year   = end_yr
+      df <- unicefdata(
+        indicator = code,
+        year      = start_yr:end_yr
       )
       
       # Standardise column names
@@ -118,7 +117,7 @@ pull_indicator <- function(code, label, start_yr = 2000,
           indicator_label = label
         )
       
-      cat(glue(" → {nrow(df):,} rows\n"))
+      cat(glue(" → {format(nrow(df), big.mark=',')} rows\n"))
       return(df)
       
     }, error = function(e) {
@@ -164,7 +163,7 @@ for (dom in unique(indicator_manifest$domain)) {
   if (length(domain_list) > 0) {
     raw_data_list[[dom]] <- bind_rows(domain_list)
     n_rows <- nrow(raw_data_list[[dom]])
-    cat(glue("\n  ✅  {dom}: {n_rows:,} total rows pulled.\n"))
+    cat(glue("\n  ✅  {dom}: {format(n_rows, big.mark=',')} total rows pulled.\n"))
     
     # Save domain-level raw file
     path <- glue("data/raw/raw_{tolower(dom)}.csv")
@@ -182,7 +181,7 @@ cat("\n\n📦 Assembling master raw dataset...\n")
 
 raw_all <- bind_rows(raw_data_list)
 
-cat(glue("  Dimensions: {nrow(raw_all):,} rows × {ncol(raw_all)} columns\n"))
+cat(glue("  Dimensions: {format(nrow(raw_all), big.mark=',')} rows × {ncol(raw_all)} columns\n"))
 cat(glue("  Indicators: {n_distinct(raw_all$indicator_code)}\n"))
 cat(glue("  Countries:  {n_distinct(raw_all$ref_area)}\n"))
 cat(glue("  Years:      {min(raw_all$time_period, na.rm=TRUE)} – ",

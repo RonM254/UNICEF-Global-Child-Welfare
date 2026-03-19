@@ -1,0 +1,36 @@
+domain,code,label,unit
+MNCH,CME_MRY0T4,Under-5 mortality rate,"per 1,000 live births"
+MNCH,CME_MRY0,Infant mortality rate (under-1),"per 1,000 live births"
+MNCH,CME_MRY0T4_F,Under-5 mortality rate (female),"per 1,000 live births"
+MNCH,CME_MRY0T4_M,Under-5 mortality rate (male),"per 1,000 live births"
+MNCH,CME_MRY0Y4,Neonatal mortality rate,"per 1,000 live births"
+MNCH,MNCH_SAB,Skilled birth attendance,% of births
+MNCH,MNCH_ANC1,Antenatal care coverage (1+ visits),% of women
+MNCH,MNCH_ANC4,Antenatal care coverage (4+ visits),% of women
+MNCH,MNCH_PENTA3,DTP3 immunisation coverage,% of children
+MNCH,MNCH_MMR,Maternal mortality ratio,"per 100,000 live births"
+NUTR,NT_ANT_WHZ_NE2,Wasting (weight-for-height < -2 SD),% of children < 5
+NUTR,NT_ANT_HAZ_NE2,Stunting (height-for-age < -2 SD),% of children < 5
+NUTR,NT_ANT_WHZ_PO2,Overweight (weight-for-height > +2 SD),% of children < 5
+NUTR,NT_BF_EXBF,Exclusive breastfeeding (0–5 months),% of infants
+NUTR,NT_BF_EIBF,Early initiation of breastfeeding,% of newborns
+NUTR,NT_CF_ISSSF_FL,Minimum acceptable diet (6–23 m),% of children
+NUTR,HT_SH_STA_ANEM,Anaemia prevalence in women,% of women 15–49
+NUTR,NT_ANT_HAZ_NE3,Severe stunting (HAZ < -3 SD),% of children < 5
+EDU,ED_ANAR_L1,Out-of-school rate (primary),%
+EDU,ED_ANAR_L2,Out-of-school rate (lower secondary),%
+EDU,ED_CR_L1,Completion rate (primary),%
+EDU,ED_CR_L2,Completion rate (lower secondary),%
+EDU,ED_CR_L3,Completion rate (upper secondary),%
+EDU,ED_SISNA_L1,Gender parity index (primary),ratio F/M
+EDU,ED_ROFST_L1,Foundational reading skills (primary),%
+EDU,EDUNF_NARA_L1T3,Net attendance rate (primary),%
+EDU,EDUNF_NARA_L2,Net attendance rate (lower secondary),%
+WASH,WS_PPL_W-SM,Safely managed drinking water,% of population
+WASH,WS_PPL_W-B,Basic drinking water services,% of population
+WASH,WS_PPL_S-SM,Safely managed sanitation,% of population
+WASH,WS_PPL_S-B,Basic sanitation services,% of population
+WASH,WS_PPL_S-OD,Open defecation prevalence,% of population
+WASH,WS_PPL_H-B,Basic hygiene services,% of population
+WASH,WS_PPL_W-ALB,At least basic water access,% of population
+WASH,WS_PPL_S-ALB,At least basic sanitation access,% of population
